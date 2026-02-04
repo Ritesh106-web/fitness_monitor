@@ -1,0 +1,31 @@
+name: metafit_app
+description: A new Flutter project.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+environment:
+  sdk: '^3.8.0' # Ensure this is present
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.0.0
+  fl_chart: ^0.68.0
+  intl: ^0.20.2 # This version is crucial for flutter_localizations compatibility
+  uuid: ^4.0.0
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.0
+  path_provider: ^2.1.0
+  share_plus: ^7.0.0
+  # screenshot: ^2.1.0 # <-- REMOVED THIS LINE
+  provider: ^6.0.0
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
